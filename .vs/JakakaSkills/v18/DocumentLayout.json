@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mepheiru\\Documents\\GitHub\\Jakaka_Skills\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F8A40CC-6D15-486D-B689-0A7A472DB89E}|JakakaSkills\\JakakaSkills.csproj|c:\\users\\mepheiru\\documents\\github\\jakaka_skills\\jakakaskills\\myentitystates\\blunderbuss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F8A40CC-6D15-486D-B689-0A7A472DB89E}|JakakaSkills\\JakakaSkills.csproj|solutionrelative:jakakaskills\\myentitystates\\blunderbuss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F8A40CC-6D15-486D-B689-0A7A472DB89E}|JakakaSkills\\JakakaSkills.csproj|c:\\users\\mepheiru\\documents\\github\\jakaka_skills\\jakakaskills\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F8A40CC-6D15-486D-B689-0A7A472DB89E}|JakakaSkills\\JakakaSkills.csproj|solutionrelative:jakakaskills\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F8A40CC-6D15-486D-B689-0A7A472DB89E}|JakakaSkills\\JakakaSkills.csproj|c:\\users\\mepheiru\\documents\\github\\jakaka_skills\\jakakaskills\\jakakaskills.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2F8A40CC-6D15-486D-B689-0A7A472DB89E}|JakakaSkills\\JakakaSkills.csproj|solutionrelative:jakakaskills\\jakakaskills.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Blunderbuss.cs",
+              "DocumentMoniker": "C:\\Users\\Mepheiru\\Documents\\GitHub\\Jakaka_Skills\\JakakaSkills\\MyEntityStates\\Blunderbuss.cs",
+              "RelativeDocumentMoniker": "JakakaSkills\\MyEntityStates\\Blunderbuss.cs",
+              "ToolTip": "C:\\Users\\Mepheiru\\Documents\\GitHub\\Jakaka_Skills\\JakakaSkills\\MyEntityStates\\Blunderbuss.cs",
+              "RelativeToolTip": "JakakaSkills\\MyEntityStates\\Blunderbuss.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-26T01:06:23.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Main.cs",
+              "DocumentMoniker": "C:\\Users\\Mepheiru\\Documents\\GitHub\\Jakaka_Skills\\JakakaSkills\\Main.cs",
+              "RelativeDocumentMoniker": "JakakaSkills\\Main.cs",
+              "ToolTip": "C:\\Users\\Mepheiru\\Documents\\GitHub\\Jakaka_Skills\\JakakaSkills\\Main.cs",
+              "RelativeToolTip": "JakakaSkills\\Main.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA5wBgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-17T02:56:41.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JakakaSkills.csproj",
+              "DocumentMoniker": "C:\\Users\\Mepheiru\\Documents\\GitHub\\Jakaka_Skills\\JakakaSkills\\JakakaSkills.csproj",
+              "RelativeDocumentMoniker": "JakakaSkills\\JakakaSkills.csproj",
+              "ToolTip": "C:\\Users\\Mepheiru\\Documents\\GitHub\\Jakaka_Skills\\JakakaSkills\\JakakaSkills.csproj",
+              "RelativeToolTip": "JakakaSkills\\JakakaSkills.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-10-17T02:56:34.04Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

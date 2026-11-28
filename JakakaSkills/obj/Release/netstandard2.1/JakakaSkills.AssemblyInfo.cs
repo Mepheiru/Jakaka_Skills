@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("JakakaSkills")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+833aedab45abadea016fa35d83e28d5fbf25d9b3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+049c3be7af0e46428622a88b75fe9bc350f2961e")]
 [assembly: System.Reflection.AssemblyProductAttribute("JakakaSkills")]
 [assembly: System.Reflection.AssemblyTitleAttribute("JakakaSkills")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

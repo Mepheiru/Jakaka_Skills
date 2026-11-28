@@ -19,5 +19,10 @@ Switchback - A highly versatile shotgun and smg hybrid that scales different for
 
   <img src="https://github.com/Mepheiru/Jakaka_Skills/blob/main/Assets/Switchback.png?raw=true" width="128">
 
+## Operator
+Lightshow - A laser shotgun that may or may not be overpowered
+
+  <img src="https://github.com/Mepheiru/Jakaka_Skills/blob/main/Assets/Lightshow.png?raw=true" width="128">
+
 ## Hi :3
 so this is the second full build of this mod as i literally lost all the code and had to redo it all cuz im cool like that anyway hope you all enjoy sorry for like the year gap in updates lmao xb
