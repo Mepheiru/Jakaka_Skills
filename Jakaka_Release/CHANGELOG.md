@@ -1,3 +1,11 @@
+**2.1.1 Changes:**
+
+* Fixed Typo
+
+**2.1.0 Changes:**
+
+* Added skill for Operator
+
 **2.0.1 Changes:**
 
 * Changed icon for reasons

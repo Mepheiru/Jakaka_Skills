@@ -1,3 +1,5 @@
 JakakaSkills/bin/
 JakakaSkills/obj/
 .vs/
+.gitignore
+UpgradeLog.htm

@@ -1,5 +1,5 @@
 # The BESTEREST skills mod EVER
-this mod adds currently 4 skills which each have unique gimmicks or attributes attached to them make sure to read your descriptions and skill tab thingeys or whatever they called!!!!!!
+this mod adds currently 5 skills which each have unique gimmicks or attributes attached to them make sure to read your descriptions and skill tab thingeys or whatever they called!!!!!!
 
 ## Bandit
 Vendetta - A 6 round primary revolver that when alt fired dumps the magazine all at once
